@@ -1,7 +1,7 @@
 PKG_CODE="SSTlinks"
 VERSION="2.30"
-URL="http://links.twibright.com/download/links-2.30.tar.gz"
-SHA256=""
+URL="https://links.twibright.com/download/links-2.30.tar.gz"
+SHA256="7f0d54f4f7d1f094c25c9cbd657f98bc998311122563b1d757c9aeb1d3423b9e"
 
 build_links() {
     banner "Building: links ${VERSION}"
